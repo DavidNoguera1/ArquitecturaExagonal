@@ -1,0 +1,85 @@
+COMO USAR EL PROTOTIPO "risk-evaluator"
+=======================================
+
+1) REQUISITOS
+-------------
+- Tener Node.js instalado (version 18 o superior recomendada).
+
+2) UBICACION DEL PROYECTO
+-------------------------
+- Carpeta del sistema: risk-evaluator
+- Ruta esperada: C:\Users\David\Documents\ArquitecturaExagonal\risk-evaluator
+
+3) INSTALACION (SOLO LA PRIMERA VEZ)
+------------------------------------
+Abrir terminal en la carpeta risk-evaluator y ejecutar:
+
+npm install
+
+4) EJECUCION EN MODO CONSOLA (SIN EXPRESS)
+------------------------------------------
+Ejemplo:
+
+node app.js consola Tumaco
+
+Tambien puedes usar:
+
+npm run consola
+
+Formato de salida esperado:
+
+=================================
+Municipio: Tumaco
+Nivel: RIESGO ALTO
+Mensaje: ...
+=================================
+
+5) EJECUCION EN MODO HTTP (LOCALHOST)
+-------------------------------------
+Iniciar servidor:
+
+npm start
+
+El servidor queda en:
+
+http://localhost:3000
+
+Consultar un municipio:
+
+http://localhost:3000/riesgo/Tumaco
+
+Ejemplo con navegador o Postman:
+
+GET http://localhost:3000/riesgo/Pasto
+
+Respuesta esperada (JSON):
+
+{
+  "municipio": "Pasto",
+  "nivel": "RIESGO MEDIO",
+  "mensaje": "..."
+}
+
+6) MUNICIPIOS DISPONIBLES EN DATOS SIMULADOS
+---------------------------------------------
+- Tumaco
+- Pasto
+- Manizales
+- Cucuta
+
+Archivo de datos:
+
+risk-evaluator\data\riesgos.json
+
+7) CAMBIAR O AGREGAR DATOS
+--------------------------
+- Editar el archivo riesgos.json y agregar nuevos municipios.
+- No se debe modificar el nucleo para esto, solo el adaptador/datos.
+
+8) ESTRUCTURA HEXAGONAL IMPLEMENTADA
+------------------------------------
+- Core (logica): risk-evaluator\core
+- Puertos: risk-evaluator\core\ports
+- Adaptadores: risk-evaluator\adapters
+- Orquestador: risk-evaluator\app.js
+

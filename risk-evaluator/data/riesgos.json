@@ -1,0 +1,26 @@
+[
+  {
+    "municipio": "Tumaco",
+    "violencia": true,
+    "clima": true,
+    "infraestructuraVial": true
+  },
+  {
+    "municipio": "Pasto",
+    "violencia": false,
+    "clima": true,
+    "infraestructuraVial": false
+  },
+  {
+    "municipio": "Manizales",
+    "violencia": false,
+    "clima": false,
+    "infraestructuraVial": true
+  },
+  {
+    "municipio": "Cucuta",
+    "violencia": true,
+    "clima": false,
+    "infraestructuraVial": true
+  }
+]
